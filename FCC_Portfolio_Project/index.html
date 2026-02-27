@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>William Boren's Portfolio</title>
+    <meta name="description" content="Portfolio of my Web Development Skills">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.12.1/css/all.css" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css?family=Arvo" rel="stylesheet">
+</head>
+
+<body>
+    <nav id="navbar" class="nav-bar">
+        <input class="menu-btn" type="checkbox" id="menu-btn" />
+        <label class="menu-icon" for="menu-btn"><span class="navicon"></span></label>
+        <!--Had some help with converting my nav menu to a burger in mobile.
+            I followed @mutedblues codepen example to figure out how to get mine to work.
+             I just wanted to put a well deserved thankyou in my code and give credit where it is due https://codepen.io/mutedblues-->
+        <ul class="menu">
+            <li><a href="#welcome-section" class="hover1">Home</a></li>
+            <li><a href="#about" class="hover2">About</a></li>
+            <li><a href="#skills" class="hover3">Skills</a></li>
+            <li><a href="#projects" class="hover4">Projects</a></li>
+            <li><a href="#techs" class="hover5">Techs</a></li>
+            <li><a href="#contact" class="hover6">Contact</a></li>
+        </ul>
+    </nav>
+    <!--_______________________________________this is the whole page div_________________________________________-->
+    <main>
+        <!--_______________________________________this is the whole page div_________________________________________-->
+        <div id="welcome-section">
+            <div id="profile-pic-row">
+                <img src="./OtherPictures/cole.png" alt="Picture of Me" id="profile-pic">
+            </div>
+            <div id="media-platforms-top">
+                <!--___________________________________id="profile-link" is for fcc passing test-->
+                <a href="https://github.com/williycole" target="_blank" id="profile-link">
+                    <i class="fab fa-github-square"></i>
+                </a>
+                <a href="https://www.freecodecamp.org/williy_cole" target="_blank">
+                    <i class="fab fa-free-code-camp"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/cole-boren-4b0b3a50/" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+            <h1 id="welcome-name">
+                William Cole Boren @Williy_Cole
+            </h1>
+            <p id="topSkills">Aspiring Front-end Developer HTML, CSS, JavaScript</p>
+        </div>
+        <div id="containerMyInfo">
+            <div id="about" class="bottom-border">
+                <div class="heading-background">
+                    <h1 class="heading-title">
+                        About
+                    </h1>
+                </div>
+                <h2>About Me</h2>
+                <div>
+                    <p>
+                        I am a self taught aspiring Front-End Developer and career-changer, who found a love for
+                        Web-Development during Covid-19. My educational background and past work experience is in
+                        Geology. In my free time I love to code, do house projects with my wife, skateboard, and compete
+                        in powerlifting. I enjoy work that is concise, engaging, challenging, and requires problem
+                        solving from both an analytical, and creative perspective.
+                    </p>
+                    <h2>My Goals</h2>
+                    <p>
+                        I am currently working towards landing a frontend developer job. I plan on working in house for
+                        the first 3-5 years of my career and hope to get my start somewhere with a good team of people
+                        that appreciate my enthusiasm, and are willing to let me learn as much as I can. I plan to then
+                        eventually move to remote work as a Fullstack developer.
+                    </p>
+                </div>
+            </div>
+            <div id="skills">
+                <div class="heading-background">
+                    <h1 class="heading-title">
+                        Skills
+                    </h1>
+                </div>
+                <h2>Interpersonal skills</h2>
+                <div class="bottom-border">
+                    <p>
+                        I possess a strong work ethic. I am self motivated with a positive attitude. I do not shy away
+                        from extra responsibilities, and I strive to create a work environment that yields productive
+                        results.
+                    </p>
+                    <h2>Formal Education</h2>
+                    <p>
+                        I received a Bachelor's of Science in Geology from the University of Mississippi.Geology relies
+                        heavily on thinking about things in unfamiliar or abstract ways.I believe that these qualities
+                        make me a valuable, adaptable, and unique team player.
+                    </p>
+                    <h2>Currently Learning</h2>
+
+                    <p>
+                        I am currently working through material at Freecodecamp, Udacity and Tech901’s 14 week Web
+                        Programing bootcamp.
+                    </p>
+                </div>
+            </div>
+            <!-- <div class="link-background2">
+                        <ul class="menu">
+                            <li><a href="https://williycole.github.io/FCCGridCertTracker/" class="hover2">Check
+                                    out my
+                                    Certificaitons</a></li>
+                        </ul>
+                    </div> -->
+            <!--Projects Section Starts Here-->
+            <div id="projects" class="bottom-border">
+                <div class="heading-background">
+                    <h1 class="heading-title">
+                        Projects & Past Work
+                    </h1>
+                </div>
+                <!--Make text appear when you click on an image that has a built in link to clikc on the text that appears, this should be easy and allow you to keep your grid.-->
+                <div class="projects-container">
+                    <div class="row">
+                        <div class="column">
+                            <div class="card">
+                                <div class="project-img-position">
+                                    <img src="Projects/ProductLandingPage.jpg" class="project-tile projects-img"
+                                        alt="image of my product landing page project">
+                                </div>
+                                <div class="container">
+                                    <h2>Product Landing Page</h2>
+                                    <a href="https://williycole.github.io/Product_Landing_Page/" target="_blank"
+                                        class="project-tile"><button class="button">Check it out</button></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="column">
+                                <div class="card">
+                                    <div class="project-img-position">
+                                        <img src="Projects/TechnicalDocumentPage.jpg" class="projects-img"
+                                            alt="image of my technical document project">
+                                    </div>
+                                    <div class="container">
+                                        <h2>Technical Document</h2>
+                                        <a href="https://williycole.github.io/Technical_Document_Page/"
+                                            target="_blank"><button class="button">Check it out</button></a>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="column">
+                                    <div class="card">
+                                        <div class="project-img-position">
+                                            <img src="Projects/SurveyFormPage.jpg" class="projects-img"
+                                                alt="image of my powerlifting survey form project">
+                                        </div>
+                                        <div class="container">
+                                            <h2>Power Lifting Survey Form</h2>
+                                            <a href="https://williycole.github.io/surveyform/" target="_blank"
+                                                class="project-tile"><button class="button">Check it
+                                                    out</button></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="column">
+                                        <div class="card">
+                                            <div class="project-img-position">
+                                                <img src="Projects/PhotoPortfolioTemplate.jpg" class="projects-img"
+                                                    alt="image of my photo portfolio template project">
+                                            </div>
+                                            <div class="container">
+                                                <h2>Photo Portfolio Page</h2>
+                                                <a href="https://williycole.github.io/Photo_portfolio_Template/"
+                                                    target="_blank"><button class="button">Check it
+                                                        out</button></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="column">
+                                            <div class="card">
+                                                <div class="project-img-position">
+                                                    <img src="Projects/MadisonBorenInteriors.jpg" class="projects-img"
+                                                        alt="image of my wordpress freelance work">
+                                                </div>
+                                                <div class="container">
+                                                    <h2>Client's Site (WIP)</h2>
+                                                    <a href="" target="_blank"><button class="button">Check it
+                                                            out</button></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="column">
+                                                <div class="card">
+                                                    <div class="project-img-position">
+                                                        <img src="Projects/TributePage.jpg" class="projects-img"
+                                                            alt="image of my tribute page projects">
+                                                    </div>
+                                                    <div class="container">
+                                                        <h2>FCC Tribute Page</h2>
+
+                                                        <a href="https://williycole.github.io/tributepage/"
+                                                            target="_blank"><button class="button">Check it
+                                                                out</button></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!--Projects Section Ends Here-->
+                                    <!--techs div starts here-->
+                                    <div id="techs" class="bottom-border">
+                                        <div class="heading-background">
+                                            <h1 class="heading-title">
+                                                Techs
+                                            </h1>
+                                        </div>
+                                        <h2>What I use</h2>
+                                        <h3>
+                                            <i class="fab fa-html5"><span class="tech-text">HTML</span></i>
+                                            <i class="fab fa-css3-alt"><span class="tech-text">CSS</span></i>
+                                            <i class="fab fa-js-square"><span class="tech-text">JavaScript</span></i>
+                                            <!--<i class="fab fa-wordpress"><span class="tech-text">WordPress</span></i> -->
+                                            <i class="fab fa-google-play"><span class="tech-text">Google Play</span></i>
+                                            <i class="fab fa-bootstrap"><span class="tech-text">Bootstrap</span></i>
+                                            <i class="fab fa-linux"><span class="tech-text">Linux OS</span></i>
+                                            <i class="fas fa-terminal"><span class="tech-text">Bash Scripting</span></i>
+                                            <i class="fab fa-trello"><span class="tech-text">Trello</span></i>
+                                            <img class="fab responsively" src="OtherPictures/responsivly.jpg"><span
+                                                class="tech-text-responsively">Responsively</span>
+                                            <!-- <i class="fab fa-php"><span class="tech-text">PHP</span></i> -->
+                                        </h3>
+                                        <codersrank-widget username="williycole"></codersrank-widget>
+                                    </div>
+                                    <!--techs div ends here-->
+                                    <!-- contact div starts here -->
+                                    <div id="contact">
+                                        <div class="heading-background">
+                                            <h1 class="heading-title">
+                                                Contact
+                                            </h1>
+                                        </div>
+                                        <!--Media Platforms Start here ___________this a a grid also -->
+                                        <div id="media-platforms-bottom">
+                                            <a href="https://github.com/williycole" target="_blank">
+                                                <i class="fab fa-github-square"></i>
+                                            </a>
+                                            <a href="https://www.freecodecamp.org/williy_cole" target="_blank">
+                                                <i class="fab fa-free-code-camp"></i>
+                                            </a>
+                                            <a href="https://www.linkedin.com/in/cole-boren-4b0b3a50/" target="_blank">
+                                                <i class="fab fa-linkedin"></i>
+                                            </a>
+                                            <a href="https://codepen.io/williycole" target="_blank">
+                                                <i class="fab fa-codepen"></i>
+                                            </a>
+                                            <a href="mailto:william.cole.boren@gmail.com" target="_blank">
+                                                <i class="far fa-envelope"></i>
+                                            </a>
+                                            <a href="tel:9013781160">
+                                                <i class="fas fa-phone-square-alt"></i>
+                                            </a>
+                                            <a
+                                                href=" https://docs.google.com/document/d/1ZkHJE8ymp_iZSxTKaDaD-eBm9CxfCjL_fd1_b4ywJX8/export?format=pdf">
+                                                <i class="fas fa-file"></i>
+                                            </a>
+                                        </div>
+                                        <!-- contact div ends here -->
+                                    </div>
+                                </div>
+                                <!--_______________________________________this is the whole page div_________________________________________-->
+    </main>
+    <!--_______________________________________this is the whole page div_________________________________________-->
+
+    <!-- <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script> -->
+    <script src="https://profile.codersrank.io/widget/widget.js"></script>
+</body>
+
+</html>

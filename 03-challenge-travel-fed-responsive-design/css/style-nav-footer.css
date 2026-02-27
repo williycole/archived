@@ -1,0 +1,148 @@
+/* This style sheet contains all the 
+styling for the nav bar and the footer */
+
+
+/* ==========Nav/Header========== */
+header {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+    max-height: 30vh;
+    background: var(--sunray);
+}
+
+#nav-logo-position {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 10px;
+    margin: 0;
+}
+
+#nav-logo {
+    width: 80px;
+    margin: 0;
+    padding: 0;
+}
+@media (min-width:900px){
+    #nav-logo {
+        width: 100px;
+    }
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    
+}
+
+ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0;
+}
+
+li a {
+    display: flex;
+    justify-content: space-between;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    font-size: .7em;
+    letter-spacing: 2px;
+    padding: 0 .5em 0 .3em;
+    text-align: center;
+    text-decoration: none;
+    color: var(--dark-liver-horses);
+    text-transform: uppercase;
+    font-weight: 500;
+}
+@media (min-width:900px){
+    header nav a{
+        font-size: 1.2em;
+    }
+}
+
+a.hover {
+    display:inline-block;
+    position: relative;
+    color: var(--dark-liver-horses);
+}
+
+.hover::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 1px;
+  bottom: 0;
+  left: 0px;
+  background: var(--off-white);
+  transform-origin: bottom left;
+  transition: transform 0.25s ease-out;
+  padding-bottom: 2px; 
+  margin-bottom: 0px;
+}
+
+
+.hover:hover::before {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+ 
+
+
+/* ==========Footer========== */
+footer {
+    background:  var(--sunray);
+}
+
+#footer-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 80px 0;
+}
+#footer-section:after,
+#footer-section:before {
+    display: inline-block;
+    content: "";
+    border-bottom:  var(--dark-liver-horses) solid 2px;
+    width: 100%;
+}
+
+.footer-ul {
+    display: block;
+    padding: 0 25px;
+}
+
+.footer-ul a {
+    color: var(--dark-liver-horses);
+}
+
+#copy-right {
+    display: flex;
+    border: none;
+    flex-direction: row;
+    justify-content: center;
+}
+.copy-right-p:after,
+.copy-right-p:before {
+    display: inline-block;
+    content: "";
+    border-bottom:  var(--dark-liver-horses) solid 2px;
+    width: 100%;
+}

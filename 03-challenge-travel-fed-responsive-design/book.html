@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sakura no hana Inn</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="https://kit.fontawesome.com/f0e8d23775.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/style-nav-footer.css">
+</head>
+
+
+
+
+
+<!-- make all this a bit more responsive when you come back to this project, font sizes, js events, upper case, css animations that kind of stuff -->
+
+
+
+
+
+
+<body>
+    <header>
+        <figure id="nav-logo-position">
+            <img src="./images/logo.png" id="nav-logo" alt="Sakura no hana Inn Logo">
+        </figure>
+        <nav>
+
+            <ul>
+                <li><a href="index.html" class="hover">Home</a></li>
+                <li><a href="explore.html" class="hover">Explore</a></li>
+                <li><a href="book.html" class="hover">Book</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="landing-section">
+            <article class="explore-article">
+                <h2 class="explore-h2">Explore Japan's Capital City!</h2>
+                <p>
+                    The lovely Sakura no hana Inn is located in the Chūō ward right near the Hamarikyu Gardens and
+                    the
+                    Sumida River. The Chūō ward is historically the main commercial center of Tokyo. The Chuo ward
+                    is
+                    still a prime spot for visitors to Tokyo and has many attraction, resturants, and shops near
+                    by. Pharetra massa massa ultricies mi quis hendrerit dolor. Sollicitudin aliquam ultrices
+                    sagittis
+                    orci a scelerisque purus semper eget.
+                </p>
+                <video id="video" autoplay muted loop>
+                    <source src="./videos/Sakura-no-hana-Inn-book.mp4" type="video/mp4"
+                        alt="Video montage of various things and places in Tokyo Japan." id="book-video">
+                </video>
+            </article>
+            <div id="slide-show-container">
+        </section>
+
+
+
+
+        <!-- Contact & Booking Section Below -->
+        <section id="contact">
+            <h3>Contact Section</h3>
+            <p>
+                At tempor commodo ullamcorper a lacus vestibulum sed. Vel orci porta non pulvinar neque laoreet. Id
+                leo in vitae turpis massa sed elementum tempus egestas. Aenean euismod elementum nisi quis eleifend
+                quam adipiscing vitae. Non tellus orci ac auctor augue mauris augue. Viverra justo nec ultrices dui
+                sapien eget mi proin. Senectus et netus et malesuada fames. Nunc sed id semper risus. Massa sapien
+                faucibus et molestie ac feugiat. Rhoncus mattis rhoncus urna neque.
+            </p>
+            <div id="booking-container">
+                <h2>Book you Room Today!</h2>
+                <form>
+                    <div class="form-selector-container">
+                        <label for="Arriving">
+                            <h3>Arriving</h3>
+                        </label>
+                        <input type="date" required>
+                    </div>
+
+                    <div class="form-selector-container">
+                        <label for="Departing">
+                            <h3>Departing</h3>
+                        </label>
+
+                        <input type="date" required>
+                    </div>
+
+                    <div class="form-selector-container" required>
+                        <h3>Guests</h3>
+                        <input type="number" id="guests" name="guests" value="0" min="1" max="12" required>
+                        <label for="guests"></label>
+                    </div>
+                    <div id="booking-button-position">
+                        <button id="booking-button">Make a Reservation</button>
+                    </div>
+                </form>
+            </div>
+
+            <div id="landing-greeting-weather-container">
+
+                <div id="weather-api-and-time-container">
+                    <!-- the weather and time plugin will go here,
+                    place holder image for now  -->
+                    <img src="./images/placeholders/weather.jpg" alt="weather placeholder image"
+                        class="placeholder-weather">
+                </div>
+            </div>
+        </section>
+
+
+        <!-- footer section below -->
+        <footer>
+            <div id="footer-section">
+                <ul class="footer-ul">
+                    <li>
+                        <a href="index.html">home</a>
+                    </li>
+                    <li>
+                        <a href="explore.html">explore</a>
+                    </li>
+                    <li>
+                        <a href="book.html">book</a>
+                    </li>
+                </ul>
+                <ul class="footer-ul">
+                    <!-- blank for now until more JS is added -->
+                    <li>
+                        <a href="#"><i class="fas fa-phone-square"></i></a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </footer>
+
+
+        <footer id="copy-right">
+            <p class="copy-right-p">&copy; Travel Tokyo LLC</p>
+        </footer>
+    </main>
+    <!-- <script src="script.js"></script> -->
+</body>
+
+</html>

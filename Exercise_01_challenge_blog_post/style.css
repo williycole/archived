@@ -1,0 +1,296 @@
+
+
+
+/*==========Mobile View==========*/
+#main-header {
+    text-align: center;
+ }
+
+
+html {
+    background-image:url("./images/background.jpg");
+    width: 100%;
+    height: auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-attachment: fixed;
+}
+
+body {
+    margin: 0;
+    padding: 0; 
+}
+
+img {
+    display: block;
+    margin: 0 auto 0 auto ;
+}
+
+figure {
+    display: block;
+    margin: 0 auto 0 auto;
+}
+
+figcaption {
+    display: grid;
+    font-size: .7em;
+    align-items: center;
+    justify-items: center;
+    margin: 0 10% 0 10% ;
+    padding: 10px 0 50px 0;
+}
+
+aside {
+    background: wheat;
+    padding: 10px;
+}
+
+article, aside {
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    margin: 0 8% 0 8%;
+}
+
+
+main {
+    background: #bbafa181;
+}
+
+
+
+section {
+    background:#efdfcd;
+    border: solid 2px white;
+}
+
+p {
+    display: grid;
+    font-size: 15px;
+    text-align: left;
+    padding: 20px 0 30px 0;
+}
+
+embed {
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    width: 100%;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #726a61b9;
+    text-decoration: underline;
+    width: 90%;
+    height: 50%;
+    font-size: 3em;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    font-weight: 500;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+h2, h3 {
+    display: grid;
+    text-decoration: underline;
+    align-items: center;
+    justify-items: center;
+    margin: 0 auto 0 auto ;
+    padding: 20px 0 0 0;
+}
+
+#img-size-1 {
+    width:300px;
+}
+
+#img-size-2 {
+    width:300px;
+}
+
+#img-size-3 {
+    width:300px;
+}
+
+footer {
+    font-size: .9em;
+    padding: 10px 50px 10px 50px;
+    margin:0;
+    background: wheat;
+}
+#main-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #bbafa181;
+    padding: 0;
+    margin: 0;
+}
+
+#copy-right {
+    background: #726a61;
+    color: white ;
+    display: block;
+    text-align: center;
+}
+.align-center {
+    display: block;
+    text-align: center;
+    margin: 0;
+}
+
+
+
+
+
+/*==========Desktop View==========*/
+@media (min-width:900px){
+
+
+    html {
+        background-image:url("./images/background.jpg");
+        width: 100%;
+        height: auto;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: auto;
+        background-attachment: fixed;
+    }
+
+    img {
+        display: block;
+        margin: 0 auto 0 auto ;
+    }
+    
+    figure {
+        display: block;
+        margin: 0 auto 0 auto ;
+    }
+    
+    figcaption {
+        display: grid;
+        font-size: .7em;
+        align-items: center;
+        justify-items: center;
+        margin: 0 10% 0 10% ;
+        padding: 10px 0 50px 0;
+    }
+    
+    aside {
+        background: wheat;
+        padding: 10px;
+    }
+
+    article, aside {
+        display: grid;
+        align-items: center;
+        justify-items: center;
+        margin: 0 8% 0 8%;
+    }
+    
+
+    #img-size-1 {
+        width:80%;
+    }
+
+    #img-size-2 {
+        width:70%;
+    }
+
+    #img-size-3 {
+        width:60%;
+    }
+
+    embed {
+        width: 100%;
+    }
+
+    #main-header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: #bbafa181;
+        padding: 0;
+        margin: 0;
+    }
+
+
+    h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #726a61de;
+        width: 50%;
+        height: 50%;
+        font-size: 5em;
+        font-family: 'Courier New', Courier, monospace;
+        text-decoration: underline;
+        color: white;
+        font-weight: 500;
+        text-align: left;
+        padding: 0;
+        margin: 0;
+    }
+
+    h2 {
+        font-size: 2.6em;
+        font-family: 'Courier New', Courier, monospace;
+        margin:0;
+        text-decoration: underline;
+        padding: 20px 0 30px 0;
+        text-align: left;
+    }
+
+    h3 {
+        font-size: 1.8em;
+        margin:0;
+        padding: 10px 0 30px 0;
+        text-align: left;
+    }
+
+ 
+    p {
+        font-size: 1.2em;
+        margin:5% 10% 5% 10%;
+        text-align: left;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    section {
+        margin: 10% 15% 10% 15%;
+    }
+
+    footer {
+        display: block;
+        text-align: center;
+        padding: 10px 50px 10px 50px;
+        margin:0;
+        background: wheat;
+    }
+
+    #copy-right{
+        padding: 100px 0 0 0;
+    }
+
+    .section-spacing-desktop {
+        padding: 0;
+        margin: 0 15% 0 15%;
+    }
+  
+}
+
+
+
+  

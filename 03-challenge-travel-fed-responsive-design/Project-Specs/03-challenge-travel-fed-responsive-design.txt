@@ -1,0 +1,17 @@
+Browse through the attached mockups of a destination hotel. Using responsive design best practices 
+- create your own destination themed hotel website. Your completed site should meet all of the listed criteria. 
+-Submit the GitHub & GitHub pageslinks to your completed site.
+
+
+
+Feel free to use any stock photography of your choice. The asthetic of your site should align with your destination of choice. 
+ex: Japanese Escape - would likely have a Japanese name, look & feel.
+
+    Source code is organized and makes use of logical classnames and ids
+    Site is cohesize and includes at least 3 pages
+    Site Inlcudes header, footer
+    Site is accessible
+    Site includes at least 1 form
+    Site is responsive and makes use of appropriate size elements, and media queries (Sizes down appropriately on Desktop, Mobile, & Tablet
+
+You may use lorem ipsum for text We'll continue to modify this design to add additional functionality with JS.

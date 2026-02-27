@@ -1,0 +1,434 @@
+/* ******************************************
+ *******************************************
+ *
+ *
+ *
+ * This document contains all the
+ * styling for the game.
+ *
+ *
+ /*******************************************
+ *******************************************
+ *
+ *
+ * 00. common, reset css, colors  & JS Style
+ * 01. Rest of app syling
+ * 02. Error handling
+ *
+/*****************************
+ *   00. common & reset css
+ *****************************
+ *
+ */
+* {
+  font-family: "Nunito", sans-serif;
+  padding: 0;
+  margin: 0;
+}
+
+*,
+*::before,
+*::after {
+  -webkit-box-sizing: inherit;
+          box-sizing: inherit;
+}
+
+body {
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+}
+
+main {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  height: 100vh;
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+  text-align: center;
+}
+
+input[type="text"],
+textarea,
+option,
+select,
+button {
+  background-color: #4db5df;
+  border: #bf2d74 1px solid;
+  padding: 0.2rem;
+  margin: 0.6rem;
+  border-radius: 8px;
+}
+
+/*****************************
+ *   01. Rest of app syling
+ *****************************
+ *
+ */
+.day-text {
+  color: #bf2d74;
+}
+
+.main-weather-icon {
+  width: 5rem;
+}
+
+.weather-icons {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  width: 2.5rem;
+}
+
+.attribute {
+  color: #761a65;
+  opacity: 40%;
+  font-size: 9px;
+}
+
+#current-day {
+  width: 80%;
+}
+
+#user-location-selection-form {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  text-align: center;
+}
+
+#current-data {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  text-align: center;
+  color: #bf2d74;
+}
+
+#current-data-pic {
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 30rem;
+  height: 30rem;
+}
+
+#current-temp {
+  font-size: 2rem;
+}
+
+#conditions-div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+#conditions-div p {
+  width: 30%;
+}
+
+#current-weather-section {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 1rem;
+}
+
+#current-conditions {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  color: #bf2d74;
+  width: 15rem;
+}
+
+#seven-day-wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 100%;
+}
+
+#seven-days-section {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  text-align: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: reverse;
+      -ms-flex-direction: column-reverse;
+          flex-direction: column-reverse;
+  -ms-flex-wrap: wrap-reverse;
+      flex-wrap: wrap-reverse;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 70%;
+}
+
+.seven-day-conditions-container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  text-align: center;
+  width: 80%;
+  height: 9rem;
+  margin: 2px;
+  background: #2d217de3;
+  border: 2px solid #761a65;
+  border-radius: 8px;
+}
+
+.seven-day-conditions-container h1 {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.seven-day-conditions-container h2 {
+  font-size: 1.2rem;
+}
+
+.sev-dy-txt {
+  font-size: 1rem;
+}
+
+@media (min-width: 500px) {
+  .seven-day-conditions-container {
+    width: 50%;
+  }
+  .seven-day-conditions-container h1 {
+    font-size: 1.8rem;
+    font-weight: 500;
+  }
+  .seven-day-conditions-container h2 {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 768px) {
+  #seven-days-section {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: reverse;
+        -ms-flex-direction: row-reverse;
+            flex-direction: row-reverse;
+    text-align: center;
+    -ms-flex-wrap: wrap-reverse;
+        flex-wrap: wrap-reverse;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    width: 45%;
+  }
+  .seven-day-conditions-container {
+    width: 8rem;
+    height: 11rem;
+    margin: 0.5%;
+    background: #2d217de3;
+    border: 1px solid #761a65;
+  }
+  .seven-day-conditions-container h1 {
+    font-size: 2rem;
+    font-weight: 500;
+  }
+  .seven-day-conditions-container h2 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (min-width: 950px) {
+  .seven-day-conditions-container {
+    width: 9rem;
+    height: 11rem;
+    margin: 0.5%;
+    background: #2d217de3;
+    border: 1px solid #761a65;
+  }
+}
+
+@media (min-width: 1100px) {
+  #seven-days-section {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: reverse;
+        -ms-flex-direction: row-reverse;
+            flex-direction: row-reverse;
+    -ms-flex-wrap: wrap-reverse;
+        flex-wrap: wrap-reverse;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    width: 100%;
+  }
+}
+
+/*****************************
+ *   02. Error handling
+ *****************************
+ *
+ */
+#error-container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  text-align: center;
+  margin: 2rem;
+  padding: 0.5rem;
+  background-color: #795ced;
+  border: dashed 3px #bf2d74;
+  border-radius: 5px;
+  height: 90vh;
+}
+
+#error-container h1 {
+  font-size: 1rem;
+  border-radius: 5px;
+  text-transform: uppercase;
+  padding: 1rem;
+  margin: 2.5rem 1rem 1rem 1rem;
+  color: #bf2d74;
+  background: #fbd5a6;
+}
+
+#error-container h2 {
+  font-size: 1rem;
+  margin: 2.5rem 0;
+}
+
+#error-container a {
+  border: #bf2d74 2px solid;
+  border-radius: 5px;
+  background: #7ad8fe;
+  color: #761a65;
+  text-decoration: none;
+  padding: 1rem;
+}
+
+#error-container h2:hover {
+  -webkit-transform: scale(0.8);
+          transform: scale(0.8);
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+
+#error-container a:visited {
+  color: #bf2d74;
+}
+
+.error-img {
+  width: 65%;
+}
+
+@media (min-width: 730px) {
+  #error-container {
+    padding: 20%;
+  }
+  #error-container {
+    text-align: center;
+    padding: 1%;
+  }
+  .error-img {
+    width: 25%;
+  }
+}
+/*# sourceMappingURL=style.css.map */
